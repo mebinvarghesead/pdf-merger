@@ -276,6 +276,45 @@
   .stat-label {
     font-size: 0.74rem; color: var(--text-muted); margin-top: 2px;
   }
+
+  .thank-you-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 680px;
+    padding: 32px 28px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .thank-you-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 20px var(--accent-glow);
+    margin-bottom: 16px;
+  }
+
+  .thank-you-card h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+
+  .thank-you-card p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .thank-you-card .heart {
+    color: #f26c6c;
+    font-size: 1.1rem;
+  }
 </style>
 </head>
 <body>
@@ -333,6 +372,12 @@
 </div>
 
 <div id="toast"></div>
+
+<div class="thank-you-card">
+  <img src="DSC00020.jpg" alt="Friend">
+  <h2>Thank You, My Friend! <span class="heart">❤️</span></h2>
+  <p>Your support and encouragement mean the world to me.<br>This tool was built with you in mind — thank you for always being there.</p>
+</div>
 
 <script>
   const { PDFDocument } = PDFLib;
